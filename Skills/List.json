@@ -1,0 +1,16 @@
+{
+  "type": "skill",
+  "packages": [
+    {
+      "id": "default-skill",
+      "uploader": "PYLinTech",
+      "name": "默认技能",
+      "description": "杰睿 JeriBot 的默认技能。",
+      "version": "1.0.0",
+      "update_time": 1779539201609,
+      "zip": "Skills/PYLinTech/default-skill.zip",
+      "icon": "Skills/PYLinTech/PYLinTech.ico",
+      "md5": "C79FA2005CAE8B08D4ECB757DA2EBD54"
+    }
+  ]
+}

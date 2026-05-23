@@ -1,0 +1,16 @@
+{
+  "type": "personality",
+  "packages": [
+    {
+      "id": "default-personality",
+      "uploader": "PYLinTech",
+      "name": "默认人格",
+      "description": "JeriBot 默认执行型助手人格，强调取证、行动、验证和简洁交付。",
+      "version": "1.1.0",
+      "update_time": 1779539029460,
+      "zip": "Personalities/PYLinTech/default-personality.zip",
+      "icon": "Personalities/PYLinTech/PYLinTech.ico",
+      "md5": "F563F7C4D06913A3FBAB0E01EB10BC41"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "memory",
+  "packages": [
+    {
+      "id": "default-memory",
+      "uploader": "PYLinTech",
+      "name": "默认记忆",
+      "description": "杰睿 JeriBot 的默认记忆。",
+      "version": "1.0.0",
+      "update_time": 1779538859110,
+      "zip": "Memories/PYLinTech/default-memory.zip",
+      "icon": "Memories/PYLinTech/PYLinTech.ico",
+      "md5": "06613698272911E076AAB917233DE568"
+    }
+  ]
+}
